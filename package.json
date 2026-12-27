@@ -1,0 +1,22 @@
+{
+  "name": "glyphselection",
+  "version": "1.0.0",
+  "description": "A lightweight, glyph-aware text selection rendering library for the web.",
+  "main": "GlyphSelection.js",
+  "files": [
+    "GlyphSelection.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": true,
+  "keywords": [
+    "glyphselection",
+    "text-selection",
+    "highlight",
+    "typography",
+    "javascript",
+    "svg",
+    "browser"
+  ],
+  "license": "MIT"
+}
