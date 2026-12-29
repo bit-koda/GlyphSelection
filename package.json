@@ -1,22 +1,52 @@
 {
-  "name": "glyphselection",
-  "version": "1.0.0",
-  "description": "A lightweight, glyph-aware text selection rendering library for the web.",
+  "name": "@sherukoda/glyphselection",
+  "version": "1.0.1",
+  "description": "A lightweight, glyph-aware JavaScript library for seamless text selection highlighting, improved glyph coverage and native browser selection behavior.",
   "main": "GlyphSelection.js",
+  "browser": "GlyphSelection.js",
   "files": [
     "GlyphSelection.js",
     "README.md",
     "LICENSE"
   ],
   "sideEffects": true,
+  "scripts": {
+    "test": "node --check GlyphSelection.js",
+    "prepublishOnly": "npm test"
+  },
+  "homepage": "https://bit-koda.github.io/Glyph-Selection/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bit-koda/GlyphSelection.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bit-koda/GlyphSelection/issues"
+  },
+  "author": {
+    "name": "Vishal Prajapati",
+    "url": "https://github.com/bit-koda"
+  },
   "keywords": [
     "glyphselection",
+    "glyph-selection",
     "text-selection",
-    "highlight",
+    "text-highlighting",
+    "selection-highlighting",
+    "glyph-aware",
     "typography",
     "javascript",
+    "vanilla-javascript",
+    "css",
     "svg",
-    "browser"
+    "dom",
+    "browser",
+    "frontend",
+    "web-development",
+    "zero-dependencies"
   ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "license": "MIT"
 }
