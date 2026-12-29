@@ -1,6 +1,7 @@
 name: Publish GlyphSelection to npm
 
 on:
+  workflow_dispatch:
   release:
     types: [published]
 
